@@ -3,7 +3,7 @@ An Array is the second level of data storage after [Field](https://github.com/ni
 The only difference between this and a Field, is that this object can hold an array of [types](https://github.com/nigeldouglass/Serialization/wiki/Types).
 
 # Creation
-To create a field you first need to instantiate a field object with the appropriate data type. Along with the name you want to store the value to and the value you would like to store.
+To create an array you first need to instantiate an array object with the appropriate data type. Along with the name you want to store the value to and the values you would like to store.
 
 For example. Store an array of prime numbers into an Example Array.
 
