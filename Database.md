@@ -6,7 +6,7 @@ A Database can hold multiple [Arrays](https://github.com/nigeldouglass/Serializa
 To create a Database you first need to instantiate a Database object. Along with the name you want to store the data to.
 
 ```C++
-Database* db = Database::Int("ExampleDB");
+Database* db = Database("ExampleDB");
 ```
 
 For example. We will be using the [Arrays](https://github.com/nigeldouglass/Serialization/wiki/Array), [Field](https://github.com/nigeldouglass/Serialization/wiki/Field) and [Object](https://github.com/nigeldouglass/Serialization/wiki/Object) example and storing them into the Database.
