@@ -7,13 +7,13 @@ To create a field you first need to instantiate a field object with the appropri
 For example. Store an integer of 1 into an Example field.
 
 ```C++
-field* f = field::Int("Example", 1)
+field* f = field::Int("Example", 1);
 ```
 
 Store a boolean of true into an Example2 field.
 
 ```C++
-field* f2 = field::Boolean("Example2", true)
+field* f2 = field::Boolean("Example2", true);
 ```
 
 # Storing Data
